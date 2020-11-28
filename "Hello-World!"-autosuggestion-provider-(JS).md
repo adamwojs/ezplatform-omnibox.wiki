@@ -1,4 +1,4 @@
-In order to create custom autosuggestion provider: 
+In order to create custom autosuggestion provider:
 
 1.  Create /src/bundle/Resources/public/js/ezomnibox-helloworld.js:
 
@@ -29,7 +29,7 @@ In order to create custom autosuggestion provider:
 
 2\. Add entry to bundle configuration src/bundle/Resources/encore/ez.config.manager.js:
 
-```
+```javascript
 const path = require('path');
 
 module.exports = (eZConfig, eZConfigManager) => {
