@@ -1,4 +1,4 @@
-In order to create custom autosuggestion provider:
+In order to create custom autosuggestion provider in your bundle:
 
 1.  Create /src/bundle/Resources/public/js/ezomnibox-helloworld.js:
 
